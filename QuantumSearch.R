@@ -1,4 +1,4 @@
-# Assignment: Quantum Search
+# Quantum Search Simulation
 # Author: Alex Buermann 
 
 library("QuantumOps")
